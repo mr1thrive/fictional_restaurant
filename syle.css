@@ -1,0 +1,26 @@
+/* Hero Section */
+.hero {
+  color: white;
+  height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+
+/* Footer */
+footer {
+  background: #343a40;
+  color: white;
+  padding: 20px 0;
+}
+
+footer a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+#cont {
+  max-width: 2000px
+}
