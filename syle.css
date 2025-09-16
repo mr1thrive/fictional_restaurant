@@ -21,6 +21,7 @@ footer a {
   margin: 0 10px;
   text-decoration: none;
 }
-#cont {
-  max-width: 2000px
+#cont.container {
+  max-width: 100%;
+  width: 100%;
 }
