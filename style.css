@@ -25,14 +25,14 @@ footer a {
   max-width: 100%;
   width: 100%;
 }
+    
+.navbar .dropdown:hover .dropdown-menu {
+  display: block;
+  margin-top: 0; /
+}
 
- .navbar .dropdown:hover .dropdown-menu {
-      display: block;
-      margin-top: 0; /* keeps it aligned under the parent */
-    }
 
-    /* optional: add a caret arrow manually if JS isn't used */
 .dropdown-toggle::after {
-  content: " ▾";  /* ▼ */
+  content: " ▾";  
   font-size: 0.8rem;
 }
